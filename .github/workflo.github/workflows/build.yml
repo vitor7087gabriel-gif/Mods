@@ -13,7 +13,7 @@ jobs:
       - uses: gradle/actions/setup-gradle@v4
         with:
           gradle-version: '4.10.3'
-      - run: unzip -o LegendsOfOoo-source.zip
+      - run: unzip -o LegendsOfOoo-source-corrigido.zip
       - run: gradle build
         working-directory: ooo
       - uses: actions/upload-artifact@v4
